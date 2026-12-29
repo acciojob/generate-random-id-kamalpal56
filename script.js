@@ -4,12 +4,12 @@ function makeid(l) {
 	let str="ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789"
     for(let i=0; i<l; i++){
 		ans+=str.charAt(
-			Math.floor(Math.random()*l);
+			Math.floor(Math.random()*str.size);
 		)
 }
 	return ans;
 }
 
-// Do not change the code below.
+// Do not change the code below. 
 const l = prompt("Enter a number."); 
-alert(makeid(l));
+alert(makeid(l)); 
